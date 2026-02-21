@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rumderland: The Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+  <div id="introScreen">
+    <div>
+      <h2>Welcome to Rumderland</h2>
+      <p>You and your friends—Jade, Alex, Eriz, Karin, Yuri, and Ree—travel to a remote island for a weekend getaway. But everything falls apart when one of you is found dead. Karin, the youngest in the group. A murderer is among the group and suspicion turns friend against friend. Everyone is desperate to uncover the truth before it’s too late. You're determined to prove your innocence and help find the killer... but the truth is far more twisted than anyone realizes.
+      <br><hr>
+      Objective:<br>
+      <br>
+      Uncover the truth. Figure out who the killer is before it's too late.
+      <br>
+      <br>
+      </p>
+      <hr>
+      <p><i>“When fear whispers, will you listen or hide?”</i></p>
+      <button id="startBtn">Start Game</button>
+    </div>
+  </div>
+
+<div id="gameTimer">Time: 0m 0s</div>
+
+  <div class="status-bar">
+    <div class="bar-label">Mental Stability</div>
+    <div class="bar"><div id="mentalFill" class="fill mental-fill"></div></div>
+    <div class="bar-label">Trust Level</div>
+    <div class="bar"><div id="trustFill" class="fill trust-fill"></div></div>
+  </div>
+
+  <div class="container">
+    <div id="dialogue" class="dialogue"></div>
+    <div class="choices">
+      <div id="yesBtn" class="choice">Yes</div>
+      <div id="noBtn" class="choice">No</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <footer style="
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding: 8px;
+  background-color: #f9f9f9;
+  font-size: 14px;
+  color: #666;
+  border-top: 1px solid #ccc;
+">
+  © 2025 Rumderland. All rights reserved.
+</footer>
+</body>
+</html>

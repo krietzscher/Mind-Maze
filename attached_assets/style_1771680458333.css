@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: black;
+  color: white;
+  font-family: 'Courier New', Courier, monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  width: 90%;
+  max-width: 600px;
+  padding: 20px;
+  text-align: left;
+}
+
+.dialogue {
+  white-space: pre-line;
+  margin-bottom: 20px;
+  min-height: 100px;
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.choice {
+  padding: 10px 15px;
+  background: #222;
+  border: 1px solid #555;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.choice:hover {
+  background: #333;
+}
+
+.status-bar {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 14px;
+}
+
+.bar-label {
+  margin-bottom: 2px;
+}
+
+.bar {
+  width: 200px;
+  height: 20px;
+  background: #444;
+  border: 1px solid #666;
+  margin-bottom: 10px;
+}
+
+.fill {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.mental-fill {
+  background: dodgerblue;
+  width: 100%;
+}
+
+.trust-fill {
+  background: limegreen;
+  width: 100%;
+}
+
+#introScreen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+  box-sizing: border-box;
+  z-index: 10;
+}
+
+#startBtn {
+  margin-top: 30px;
+  padding: 10px 20px;
+  background: #222;
+  border: 1px solid #555;
+  color: white;
+  cursor: pointer;
+}
+
+#startBtn:hover {
+  background: #333;
+}
+
+.stat-change {
+  animation: pulse 0.5s;
+}
+
+@keyframes pulse {
+  0%   { opacity: 1; }
+  50%  { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+#gameTimer {
+  position: absolute;
+  top: 12px;
+  right: 28px;
+  font-size: 14px;
+  font-weight: bold;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 6px 12px;
+  color: white;
+  border-radius: 8px;
+  z-index: 1000;
+}
