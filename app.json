@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "Rumderland",
-    "slug": "rumderland",
+    "name": "Rumderland: Mind Maze",
+    "slug": "rumderlandmindmaze",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "rumderland",
+    "scheme": "rumderlandmindmaze",
     "userInterfaceStyle": "dark",
     "newArchEnabled": true,
     "splash": {
@@ -15,10 +15,10 @@
     },
     "ios": {
       "supportsTablet": false,
-      "bundleIdentifier": "com.rumderland"
+      "bundleIdentifier": "com.rumderlandmindmaze.app"
     },
     "android": {
-      "package": "com.rumderland",
+      "package": "com.rumderlandmindmaze.app",
       "adaptiveIcon": {
         "backgroundColor": "#0a0a0a",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
